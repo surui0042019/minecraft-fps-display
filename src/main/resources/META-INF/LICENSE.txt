@@ -1,0 +1,10 @@
+Copyright (c) 2026 surui0042019
+
+All rights reserved.
+
+The compiled mod may be used in Minecraft instances. No permission is granted
+to copy, modify, or redistribute the original source code unless explicit
+permission is obtained from the copyright holder.
+
+Portions inherited from the NeoForge MDK template remain available under the
+MIT License reproduced in TEMPLATE_LICENSE.txt.

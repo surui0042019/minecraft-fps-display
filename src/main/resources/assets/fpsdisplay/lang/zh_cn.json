@@ -1,0 +1,11 @@
+{
+  "key.categories.fpsdisplay": "FPS 显示",
+  "key.fpsdisplay.decrease_size": "减小 FPS 字号",
+  "key.fpsdisplay.increase_size": "增大 FPS 字号",
+  "key.fpsdisplay.toggle_visibility": "显示或隐藏 FPS",
+  "fpsdisplay.configuration.title": "FPS 显示设置",
+  "fpsdisplay.configuration.section.fpsdisplay.client.toml": "FPS 显示",
+  "fpsdisplay.configuration.section.fpsdisplay.client.toml.title": "FPS 显示设置",
+  "fpsdisplay.configuration.fontSizePercent": "FPS 字号（%）",
+  "fpsdisplay.configuration.showFps": "显示 FPS"
+}

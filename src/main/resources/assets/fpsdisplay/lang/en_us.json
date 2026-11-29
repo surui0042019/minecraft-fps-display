@@ -1,0 +1,11 @@
+{
+  "key.categories.fpsdisplay": "FPS Display",
+  "key.fpsdisplay.decrease_size": "Decrease FPS text size",
+  "key.fpsdisplay.increase_size": "Increase FPS text size",
+  "key.fpsdisplay.toggle_visibility": "Show or hide the FPS display",
+  "fpsdisplay.configuration.title": "FPS Display Settings",
+  "fpsdisplay.configuration.section.fpsdisplay.client.toml": "FPS Display",
+  "fpsdisplay.configuration.section.fpsdisplay.client.toml.title": "FPS Display Settings",
+  "fpsdisplay.configuration.fontSizePercent": "FPS text size (%)",
+  "fpsdisplay.configuration.showFps": "Show FPS display"
+}

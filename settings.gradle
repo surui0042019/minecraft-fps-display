@@ -1,0 +1,50 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+    id 'net.neoforged.moddev.repositories' version '2.0.148'
+}
+
+def bundledMetadataDir = file('local-repo')
+
+dependencyResolutionManagement {
+    repositories {
+        clear()
+        if (bundledMetadataDir.isDirectory()) {
+            maven {
+                name = 'Bundled Minecraft Metadata'
+                url = uri(bundledMetadataDir)
+            }
+        }
+        maven {
+            name = 'CreeperHost NeoForged Mirror'
+            url = uri('https://maven.creeperhost.net/')
+        }
+        maven {
+            name = 'Minecraft Libraries'
+            url = uri('https://libraries.minecraft.net/')
+            metadataSources {
+                mavenPom()
+            }
+        }
+        maven {
+            name = 'Mojang Meta Official'
+            url = uri('https://maven.neoforged.net/mojang-meta/')
+            metadataSources {
+                gradleMetadata()
+            }
+            content {
+                includeModule('net.neoforged', 'minecraft-dependencies')
+            }
+        }
+        maven {
+            name = 'NeoForged Releases Official'
+            url = uri('https://maven.neoforged.net/releases/')
+        }
+        mavenCentral()
+    }
+}
